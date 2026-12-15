@@ -1,0 +1,8 @@
+$X
+$S
+$Settings/List
+$/axes/x/steps_per_mm=100
+$/axes/x/steps_per_mm
+$Config/Filename
+$Macros/Run=0
+$localfs/list

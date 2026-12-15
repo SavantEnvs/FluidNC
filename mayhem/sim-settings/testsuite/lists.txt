@@ -1,0 +1,6 @@
+$Startup/Show
+$RST=#
+$Report/Interval=100
+$Alarms/List
+$Errors/List
+$Commands/List

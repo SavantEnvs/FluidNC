@@ -1,0 +1,9 @@
+project: savantenvs/FluidNC
+target: sim-config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sim-config/testsuite
+cmds:
+  - cmd: /mayhem/fluidnc_sim config @@
+    afl: true
+    timeout: 60

@@ -1,0 +1,9 @@
+$I
+$G
+$#
+$$
+$N
+$Config/Filename=fz.yaml
+$X
+$J=G91 X1 F100
+?

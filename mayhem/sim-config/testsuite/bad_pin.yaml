@@ -1,0 +1,4 @@
+name: fz
+board: none
+coolant:
+  flood_pin: gpio.99999999999

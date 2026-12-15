@@ -1,0 +1,8 @@
+project: savantenvs/FluidNC
+target: http-command
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http-command/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_http_command
+    libfuzzer: true
